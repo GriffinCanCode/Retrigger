@@ -25,6 +25,6 @@
   "name": "retrigger-benchmarks",
   "devDependencies": {
     "webpack": "^5.110.1",
-    "vite": "^8.2.2"
+    "vite": "^8.3.7"
   }
 }
