@@ -9,7 +9,7 @@
 # Build from the repository root:
 #   docker build -f deploy/docker/Dockerfile.alpine -t retrigger:alpine .
 
-FROM alpine:3.24 AS builder
+FROM alpine:3.25 AS builder
 
 RUN apk add --no-cache \
         build-base \
@@ -36,7 +36,7 @@ RUN TARGET="$(uname -m)-unknown-linux-musl" \
     && install -m 0755 "target/$TARGET/release/retrigger" /tmp/retrigger \
     && /tmp/retrigger --version
 
-FROM alpine:3.24 AS runtime
+FROM alpine:3.25 AS runtime
 LABEL maintainer="Retrigger Team"
 LABEL description="Ultra-fast file system watcher (Alpine minimal)"
 
