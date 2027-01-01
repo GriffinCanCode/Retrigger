@@ -9,7 +9,7 @@
 
 ARG NODE_MAJOR=22
 
-FROM alpine:3.24 AS build
+FROM alpine:3.25 AS build
 
 ENV CARGO_TERM_COLOR=always \
     RUSTFLAGS="-C target-feature=-crt-static"
